@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Playground - Technical Assessment
 
 A polished, frontend-only AI interface prototype built with Next.js, React, TypeScript, and Tailwind CSS. This project showcases modern web development practices with accessibility, responsive design, and a comprehensive component library.
@@ -507,3 +508,6 @@ For questions or feedback about this technical assessment, please refer to the e
 \`\`\`
 
 ```json file="" isHidden
+=======
+# AI-Modal
+>>>>>>> 8bdab5549e22b7c76104ee1a7ec681031aa1f27f
